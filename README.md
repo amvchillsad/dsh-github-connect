@@ -1,4 +1,4 @@
-# dsh-github-connect
+# GitHub: подключение
 
 [English](README.en.md) | **Русский**
 
@@ -175,5 +175,4 @@ node verify-live.mjs owner/repo
 
 ## Лицензия
 
-MIT, см. [LICENSE](LICENSE). Иконка и путь внутри неё − из GitHub octicons, тоже MIT; атрибуция в
-LICENSE.
+MIT, см. [LICENSE](LICENSE).

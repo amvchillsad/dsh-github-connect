@@ -1,4 +1,4 @@
-# dsh-github-connect
+# GitHub: connect
 
 **English** | [Русский](README.md)
 
@@ -177,5 +177,4 @@ Save `package.json` **without a BOM**: DSH validates the installed manifest and 
 
 ## License
 
-MIT, see [LICENSE](LICENSE). The icon and the path inside it come from GitHub octicons, also MIT;
-attribution is in LICENSE.
+MIT, see [LICENSE](LICENSE).

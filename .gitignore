@@ -1,0 +1,15 @@
+# dependencies and build output never belong in the repo
+node_modules/
+*.tgz
+*.zip
+*.log
+
+# local scratch and the reference note used while writing the README
+референс.md
+scratch/
+
+# editor and OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

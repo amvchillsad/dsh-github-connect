@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "GitHub connect",
+    "description": "Fifteen GitHub tools for the agent and a left-rail panel: browse a repository, read and edit files with syntax highlighting, see commit and pull-request diffs, upload binaries, and commit several files atomically. The panel has its own sign-in, and no token copy is written to disk.",
+    "detail": "docs/DETAIL.md"
+  }
+}
